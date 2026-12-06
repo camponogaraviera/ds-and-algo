@@ -29,6 +29,7 @@ jobs:
       ubuntu-latest # Define the operating system (a.k.a runner) on which the job will run.
       # To test on multiple OS platforms, one has to use "runs-on: ${{ matrix.os}}" followed by "strategy: matrix: os: [os1, os2,...,osn]".
     permissions: # Define the permissions for the job.
+      contents: read # Needed by actions/checkout to read the repository.
       issues: write # In this case, it needs to write issues.
       pull-requests: write # In this case, it needs to write pull requests.
     steps: # Define the steps to be executed in the job.
@@ -51,7 +52,7 @@ jobs:
         run: uv sync --locked --no-build
 
       - name: Run Black
-        run: uv run black --locked --no-sync --no-build black --check . # Check the code formatting using black.
+        run: uv run --locked --no-sync --no-build black --check . # Check the code formatting using black.
 
       - name: Run Flake8
         run: uv run --locked --no-sync --no-build flake8 . # Check the code style using flake8.
