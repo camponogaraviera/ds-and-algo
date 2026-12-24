@@ -6,9 +6,9 @@ const pluginJSDoc = require("eslint-plugin-jsdoc");
 const pluginJest = require("eslint-plugin-jest");
 
 module.exports = [
+  { ignores: [".pnp.*", ".yarn/**"] }, // Ignore yarn files.
   {
     files: ["**/*.js", "**/*.jsx"],
-    ignores: [".yarn/**"], // Ignore yarn files.
     ...js.configs.recommended,
     languageOptions: {
       parser: babelParser,

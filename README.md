@@ -2,7 +2,7 @@
 
 [![SonarQube Cloud](https://sonarcloud.io/images/project_badges/sonarcloud-light.svg)](https://sonarcloud.io/summary/overall?id=camponogaraviera_ds-and-algo)
 
-[![Python](https://img.shields.io/badge/Python-3.13.5-informational)](https://www.python.org/downloads/)
+[![Python](https://img.shields.io/badge/Python-3.13-informational)](https://www.python.org/downloads/)
 [![Node.js](<https://img.shields.io/badge/Node.js_(LTS)-v24.21.0-informational>)](https://nodejs.org/en)
 [![YARN](https://img.shields.io/badge/YARN-4.18.1-informational)](https://yarnpkg.com/)
 [![Contributions](https://img.shields.io/badge/contributions-welcome-orange?style=flat-square)](https://github.com/camponogaraviera/ds-and-algo/pulls)
@@ -137,7 +137,7 @@ python -m pip install uv==0.11.16
 Create a virtual environment named "dsa-env" with uv:
 
 ```bash
-uv venv dsa-env --python 3.13.5
+uv venv dsa-env --python 3.13
 ```
 
 Activate the environment:

@@ -41,7 +41,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v4 # Set up a Python environment for the job.
         with:
-          python-version: "3.13.5" # Specify the version of Python to be used.
+          python-version: "3.13" # Specify the version of Python to be used.
 
       - name: Install uv
         uses: astral-sh/setup-uv@c771a70e6277c0a99b617c7a806ffedaca235ff9 # v9.0.0
@@ -49,7 +49,7 @@ jobs:
           version: "0.12.5"
 
       - name: Install Python dependencies
-        run: uv sync --locked --no-build
+        run: uv sync --locked --no-build --no-install-project
 
       - name: Run Black
         run: uv run --locked --no-sync --no-build black --check . # Check the code formatting using black.

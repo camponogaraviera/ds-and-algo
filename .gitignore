@@ -61,3 +61,7 @@ package-lock.json
 # 2) Gitignore rules only affect untracked files. To affect tracked files, untrack the file first and then commit the change.       
 #
 #----- Gitignore Cheat Sheet -----#
+
+# Yarn
+.pnp.*
+.yarn/install-state.gz
